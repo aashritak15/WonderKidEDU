@@ -1,7 +1,7 @@
 
 import { useState, useEffect } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { Heart, Menu, X } from "lucide-react";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -41,7 +41,7 @@ const Navbar = () => {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-white shadow-md py-2" : "bg-transparent py-4"
+        isScrolled ? "bg-cream/90 backdrop-blur-md shadow-[0_2px_16px_rgba(63,61,86,0.06)] py-2" : "bg-transparent py-4"
       }`}
     >
       <div className="wk-container flex justify-between items-center">
@@ -51,7 +51,7 @@ const Navbar = () => {
             alt="Wonder Kid EDU" 
             className="h-12 w-auto" 
           />
-          <span className="font-bold text-wonderkid-blue">Wonder Kid EDU</span>
+          <span className="font-semibold tracking-headline text-ink">Wonder Kid EDU</span>
         </Link>
         
         {/* Desktop Navigation */}
@@ -74,15 +74,20 @@ const Navbar = () => {
           <a href="https://hcb.hackclub.com/donations/start/wonder-kid-edu" 
              target="_blank" 
              rel="noopener noreferrer" 
-             className="btn-primary">
-            Donate Now
+             className="btn-subtle text-sm">
+            <Heart size={14} aria-hidden="true" /> Donate
           </a>
+          <Link to="/learn" className="btn-primary">
+            Start Learning
+          </Link>
         </div>
         
         {/* Mobile menu button */}
         <button 
-          className="md:hidden text-gray-700 hover:text-wonderkid-blue"
+          className="md:hidden rounded-full p-2 text-ink hover:text-sky-ink"
           onClick={() => setIsMenuOpen(!isMenuOpen)}
+          aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+          aria-expanded={isMenuOpen}
         >
           {isMenuOpen ? (
             <X size={24} />
@@ -94,7 +99,7 @@ const Navbar = () => {
       
       {/* Mobile Navigation */}
       {isMenuOpen && (
-        <div className="md:hidden bg-white shadow-md py-4 px-6 animate-fadeIn">
+        <div className="md:hidden bg-cream shadow-md py-4 px-6 animate-fadeIn">
           <div className="flex flex-col space-y-4">
             <button 
               onClick={() => handleNavLinkClick("home")} 
@@ -111,11 +116,14 @@ const Navbar = () => {
             <Link to="/learn" className="nav-link">
               Learn
             </Link>
+            <Link to="/learn" className="btn-primary w-full text-center">
+              Start Learning
+            </Link>
             <a href="https://hcb.hackclub.com/donations/start/wonder-kid-edu" 
                target="_blank" 
                rel="noopener noreferrer" 
-               className="btn-primary w-full text-center">
-              Donate Now
+               className="btn-subtle justify-center">
+              <Heart size={14} aria-hidden="true" /> Donate
             </a>
           </div>
         </div>

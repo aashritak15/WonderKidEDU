@@ -11,12 +11,12 @@ const AboutSection = () => {
           </p>
         </div>
         
-        <div className="bg-blue-50 py-12 px-8 rounded-xl mb-16">
+        <div className="bg-sky/20 py-12 px-8 rounded-xl mb-16">
           <h3 className="text-3xl font-bold text-center mb-12 text-wonderkid-blue">Our Goals</h3>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="card p-6 text-center">
-              <div className="w-20 h-20 bg-blue-100 rounded-full mx-auto mb-6 flex items-center justify-center">
+              <div className="w-20 h-20 bg-sky/40 rounded-full mx-auto mb-6 flex items-center justify-center">
                 <Book className="text-wonderkid-blue h-10 w-10" />
               </div>
               <h4 className="text-xl font-bold mb-4 text-wonderkid-blue">Accessible Learning Resources</h4>
@@ -26,7 +26,7 @@ const AboutSection = () => {
             </div>
             
             <div className="card p-6 text-center">
-              <div className="w-20 h-20 bg-purple-100 rounded-full mx-auto mb-6 flex items-center justify-center">
+              <div className="w-20 h-20 bg-lavender/50 rounded-full mx-auto mb-6 flex items-center justify-center">
                 <Users className="text-wonderkid-purple h-10 w-10" />
               </div>
               <h4 className="text-xl font-bold mb-4 text-wonderkid-purple">Increase Community Engagement</h4>
@@ -36,7 +36,7 @@ const AboutSection = () => {
             </div>
             
             <div className="card p-6 text-center">
-              <div className="w-20 h-20 bg-gradient-to-br from-blue-100 to-purple-100 rounded-full mx-auto mb-6 flex items-center justify-center">
+              <div className="w-20 h-20 bg-lavender/50 rounded-full mx-auto mb-6 flex items-center justify-center">
                 <Award className="text-wonderkid-blue h-10 w-10" />
               </div>
               <h4 className="text-xl font-bold mb-4 text-gradient">Expert-led Learning Initiatives</h4>
@@ -58,24 +58,24 @@ const AboutSection = () => {
             </p>
           </div>
           
-          <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-xl">
+          <div className="bg-lavender/30 p-8 rounded-xl">
             <h3 className="text-2xl font-bold mb-4 text-wonderkid-purple">Our Impact</h3>
             <ul className="space-y-4">
               <li className="flex items-start">
                 <div className="bg-white rounded-full p-1 mr-3 mt-1">
-                  <div className="bg-wk-gradient w-4 h-4 rounded-full"></div>
+                  <div className="bg-sky w-4 h-4 rounded-full"></div>
                 </div>
                 <span>172+ Hours of live tutoring</span>
               </li>
               <li className="flex items-start">
                 <div className="bg-white rounded-full p-1 mr-3 mt-1">
-                  <div className="bg-wk-gradient w-4 h-4 rounded-full"></div>
+                  <div className="bg-sky w-4 h-4 rounded-full"></div>
                 </div>
                 <span>102+ student signups</span>
               </li>
               <li className="flex items-start">
                 <div className="bg-white rounded-full p-1 mr-3 mt-1">
-                  <div className="bg-wk-gradient w-4 h-4 rounded-full"></div>
+                  <div className="bg-sky w-4 h-4 rounded-full"></div>
                 </div>
                 <span>6+ Community Projects</span>
               </li>

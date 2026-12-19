@@ -1,12 +1,12 @@
-@import '@fontsource/poppins';
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* cream #FFFBF5 / charcoal #3F3D56 */
+    --background: 36 100% 98%;
+    --foreground: 245 16% 29%;
 
     --card: 0 0% 100%;
     --card-foreground: 222.2 84% 4.9%;
@@ -31,7 +31,7 @@
 
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --ring: 209 39% 54%;
 
     --radius: 0.5rem;
 
@@ -90,10 +90,9 @@
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
-  .prose {
-    font-family: 'Archivo', sans-serif;
+  h1, h2, h3, h4 {
+    letter-spacing: -0.02em;
   }
-  
 }
 
 @layer base {
@@ -102,7 +101,20 @@
   }
 
   body {
-    @apply bg-background text-foreground font-['Poppins',_sans-serif];
+    @apply bg-cream text-ink font-sans antialiased leading-relaxed;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-sky-ink ring-offset-2 ring-offset-cream;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
   }
 }
 
@@ -121,32 +133,43 @@
     z-index: -1;
   }
 
+  /* Kept for existing usages: now a solid charcoal heading color, no gradient. */
   .text-gradient {
-    @apply bg-wk-gradient text-transparent bg-clip-text;
+    @apply text-ink;
   }
 
+  /* Solid pastel buttons: always dark text on pastel fills for WCAG AA. */
   .btn-primary {
-    @apply bg-wk-gradient hover:bg-wk-gradient-hover text-white py-2 px-6 rounded-full shadow-md transition-all duration-300;
+    @apply inline-flex items-center justify-center bg-sky text-ink font-medium py-2 px-6 rounded-full shadow-[0_4px_14px_rgba(91,141,184,0.25)] hover:bg-[#95BBE0] hover:shadow-[0_6px_18px_rgba(91,141,184,0.3)] transition-all duration-300;
   }
 
   .btn-outline {
-    @apply border-2 border-wonderkid-purple text-wonderkid-purple hover:bg-wonderkid-purple hover:text-white py-2 px-6 rounded-full shadow-md transition-all duration-300;
+    @apply inline-flex items-center justify-center border-2 border-lavender bg-white/60 text-ink font-medium py-2 px-6 rounded-full shadow-sm hover:bg-lavender transition-all duration-300;
+  }
+
+  .btn-subtle {
+    @apply inline-flex items-center gap-1.5 text-ink-muted hover:text-ink py-2 px-3 rounded-full hover:bg-peach/60 transition-colors duration-300;
   }
 
   .nav-link {
-    @apply relative text-gray-700 hover:text-wonderkid-blue transition-colors duration-300 after:absolute after:w-0 after:h-0.5 after:bg-wk-gradient after:left-0 after:-bottom-1 after:transition-all hover:after:w-full;
+    @apply relative text-ink hover:text-sky-ink transition-colors duration-300 after:absolute after:w-0 after:h-0.5 after:bg-sky after:left-0 after:-bottom-1 after:transition-all hover:after:w-full;
   }
 
   .nav-link.active {
-    @apply text-wonderkid-blue after:w-full;
+    @apply text-sky-ink after:w-full;
+  }
+
+  /* Highlighter-style emphasis (solid fill, not gradient text). */
+  .highlight {
+    @apply bg-butter rounded-md px-2 -mx-1 [box-decoration-break:clone] [-webkit-box-decoration-break:clone];
   }
 
   .typewriter {
-    @apply overflow-hidden whitespace-nowrap border-r-4 border-wonderkid-purple;
+    @apply overflow-hidden whitespace-nowrap border-r-4 border-lavender;
   }
 
   .section-heading {
-    @apply text-3xl font-bold mb-6 sm:text-4xl text-gradient;
+    @apply text-3xl font-semibold tracking-headline mb-6 sm:text-4xl text-ink;
   }
 
   .card {
@@ -154,7 +177,7 @@
   }
 
   .video-container {
-    @apply relative pt-[56.25%] w-full bg-gray-100;
+    @apply relative pt-[56.25%] w-full bg-sky/20;
   }
 
   .video-container iframe {

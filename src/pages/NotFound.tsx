@@ -17,7 +17,7 @@ const NotFound = () => {
   return (
     <>
       <Navbar />
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-50 to-purple-50 py-20">
+      <div className="min-h-screen flex items-center justify-center bg-sky/20 py-20">
         <div className="text-center max-w-lg px-4">
           <h1 className="text-8xl font-bold text-gradient mb-6">404</h1>
           <p className="text-2xl text-gray-700 mb-8">Oops! Page not found</p>

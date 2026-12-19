@@ -165,19 +165,19 @@ export const allResources: Resource[] = [
       <hr class="my-6" />
       
       <p><em>Five studies were found to meet the evidence-based practice criteria and serve as the evidence base for PECS. Two of the studies were randomized, controlled group designs, and three were single subject studies demonstrating control through a variety of research designs including multiple baseline, alternating treatments, changing criterion, and withdrawal.</em></p>
-      <a href="https://nationalautismresources.com/the-picture-exchange-communication-system-pecs/" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#4393e3] text-white rounded-md  hover:bg-[#3786d2]">Learn More</a>
+      <a href="https://nationalautismresources.com/the-picture-exchange-communication-system-pecs/" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
   
       <hr class="my-6" />
   
       <p><em>This evidence-based practice overview on Picture Exchange Communication System (PECS) includes the following components:</em></p>
-      <a href="https://pecsusa.com/pecs/" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#4393e3] text-white rounded-md  hover:bg-[#3786d2]">Learn More</a>
+      <a href="https://pecsusa.com/pecs/" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
   
       <hr class="my-6" />
   
       <h3 class="text-lg font-semibold">What is the Picture Exchange Communication System or PECS?</h3>
       <p class="italic text-gray-700 mt-1">Description of the PECS program as defined by Lori Frost and Andrew Bondy</p>
       <p class="mt-2"><em>The Picture Exchange Communication System or PECS approach is a modified applied behavior analysis program designed for early nonverbal symbolic communication training. It is not a program designed to teach speech, although the latter is encouraged indirectly and some children begin to spontaneously use speech while enrolled in the PECS program.</em></p>
-      <a href="https://www.yellowbusaba.com/post/picture-exchange-communication-system" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#4393e3] text-white rounded-md  hover:bg-[#3786d2]">Learn More</a>
+      <a href="https://www.yellowbusaba.com/post/picture-exchange-communication-system" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
     `,
     featured: true
   },
@@ -202,7 +202,7 @@ export const allResources: Resource[] = [
   <hr class="my-6" />
 
   <p><em>Naturalistic intervention meets the evidence-base criteria with eight single-subject and two randomized group design studies, demonstrating its effectiveness for promoting communication and social skills for learners at the preschool, elementary school, and middle/high school levels.</em></p>
-  <a href="https://asdtoddler.fpg.unc.edu/book/export/html/252.html" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#4393e3] text-white rounded-md hover:bg-[#3786d2]">Learn More</a>
+  <a href="https://asdtoddler.fpg.unc.edu/book/export/html/252.html" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
 
   <hr class="my-6" />
 
@@ -229,7 +229,7 @@ export const allResources: Resource[] = [
       <hr class="my-6" />
   
       <p>A quick summary of salient features of the practice, including what it is, who it can be used with, what skills it has been used with, and settings for instruction.</p>
-      <a href="https://www.advancedautism.com/post/how-to-use-video-modeling-in-autism-therapy" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 text-white rounded-md bg-[#4393e3] hover:bg-[#3786d2]">Learn More</a>
+      <a href="https://www.advancedautism.com/post/how-to-use-video-modeling-in-autism-therapy" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
   
       <hr class="my-6" />
   
@@ -239,7 +239,7 @@ export const allResources: Resource[] = [
   
       <p>After identifying the function of the interfering behavior, FCT is used to teach a replacement behavior that is easy for the learner to use and serves the same purpose as the interfering behavior, but in a more appropriate way.</p>
   
-      <a href="https://raisingchildren.net.au/autism/therapies-guide/fct" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 text-white rounded-md bg-[#4393e3] hover:bg-[#3786d2]">Learn More</a>
+      <a href="https://raisingchildren.net.au/autism/therapies-guide/fct" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
   
       <hr class="my-6" />
   
@@ -256,7 +256,7 @@ export const allResources: Resource[] = [
   
       <p>A socially acceptable communicative response is then strengthened by reassigning the reinforcer that used to maintain the problem behavior to that new response. Finally, the FCT treatment is extended across settings and caregivers.</p>
   
-      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2846575/" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 text-white rounded-md bg-[#4393e3] hover:bg-[#3786d2]">Learn More</a>
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2846575/" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
     `,
     featured: true
   }
@@ -280,13 +280,13 @@ export const allResources: Resource[] = [
   
       <p>Task analysis meets the evidence-based practice criteria with five single-subject design studies, demonstrating its effectiveness for promoting appropriate behavior and communication skills for children at the preschool, elementary, and middle school levels.</p>
   
-      <a href="https://autisminternetmodules.org/storage/ocali-ims-sites/ocali-ims-aim/documents/TaskAnalysisOverview.pdf" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 text-white rounded-md bg-[#4393e3] hover:bg-[#3786d2]">Learn More</a>
+      <a href="https://autisminternetmodules.org/storage/ocali-ims-sites/ocali-ims-aim/documents/TaskAnalysisOverview.pdf" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
   
       <hr class="my-6" />
   
       <p><em>Each of the following points is important to address so that you can be sure the selected EBP is likely to address the learning needs of your student.</em></p>
   
-      <a href="https://afirm-modules.fpg.unc.edu/Task-Analysis/content/#/" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 text-white rounded-md bg-[#4393e3] hover:bg-[#3786d2]">Learn More</a>
+      <a href="https://afirm-modules.fpg.unc.edu/Task-Analysis/content/#/" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
     `,
     featured: true
   },
@@ -315,7 +315,7 @@ export const allResources: Resource[] = [
   
       <p><em>Response interruption/redirection meets evidence-based criteria with five single-subject design studies across the preschool, elementary, and middle/high school age range. It has been shown to be effective in promoting cognitive and behavioral goals.</em></p>
   
-      <a href="https://docs.autismspeaks.org/evidence-based-practices/rird" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 text-white rounded-md bg-[#4393e3] hover:bg-[#3786d2]">Learn More</a>
+      <a href="https://docs.autismspeaks.org/evidence-based-practices/rird" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
   
       <hr class="my-6" />
   
@@ -345,13 +345,13 @@ export const allResources: Resource[] = [
       <p>Reinforcement describes a relationship between learner behavior and a consequence that follows the behavior. This relationship is only considered reinforcement if the consequence increases the probability that a behavior will occur in the future, or at least be maintained. For example, children learn to ask for something politely if they want to receive it in return.</p>
       <p>The ultimate goal of reinforcement is to help learners with ASD learn new skills and maintain their use over time in a variety of settings with many different individuals. As such, teachers and other practitioners must identify the appropriate reinforcers that motivate individual learners with ASD.</p>
   
-      <a href="https://goldencaretherapy.com/positive-reinforcement-autism/" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 text-white rounded-md bg-[#4393e3] hover:bg-[#3786d2]">Learn More</a>
+      <a href="https://goldencaretherapy.com/positive-reinforcement-autism/" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
   
       <hr class="my-6" />
   
       <p>This evidence-based practice overview on Reinforcement (R+) includes the following components:</p>
   
-      <a href="https://afirm-modules.fpg.unc.edu/Reinforcement/content/#/lessons/2VN2s_vsi2NDD2eW5qM16RxaeISKqxN4" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 text-white rounded-md bg-[#4393e3] hover:bg-[#3786d2]">Learn More</a>
+      <a href="https://afirm-modules.fpg.unc.edu/Reinforcement/content/#/lessons/2VN2s_vsi2NDD2eW5qM16RxaeISKqxN4" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
     `,
     featured: true
   },
@@ -374,13 +374,13 @@ export const allResources: Resource[] = [
   
       <p><em>The Prompting learning module</em> describes how to develop, implement, and monitor the use of two prompting procedures: least-to-most and graduated guidance.</p>
   
-      <a href="https://afirm-modules.fpg.unc.edu/Prompting/content/#/lessons/-SpvFlYVfA6ZgATxDciNQi-9JknTkfoi" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 text-white rounded-md bg-[#4393e3] hover:bg-[#3786d2]">Learn More</a>
+      <a href="https://afirm-modules.fpg.unc.edu/Prompting/content/#/lessons/-SpvFlYVfA6ZgATxDciNQi-9JknTkfoi" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Learn More</a>
   
       <hr class="my-6" />
   
       <p><em>In the instructional session</em>, the task direction or cue (signal to use target skill) and controlling prompt (prompt that ensures learner will do the target skill successfully) are delivered simultaneously. In the probe sessions, the cue or task direction is delivered without the prompts to monitor progress.</p>
   
-      <a href="https://afirm-modules.fpg.unc.edu/Prompting/content/#/lessons/oI-yP8Lir9-4bITEu2-0c0bRrSviwVgx" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 text-white rounded-md bg-[#4393e3] hover:bg-[#3786d2]">Diagram</a>
+      <a href="https://afirm-modules.fpg.unc.edu/Prompting/content/#/lessons/oI-yP8Lir9-4bITEu2-0c0bRrSviwVgx" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 px-4 py-2 bg-[#A7C7E7] text-[#3F3D56] font-medium rounded-full hover:bg-[#95BBE0]">Diagram</a>
     `,
     featured: true
   }

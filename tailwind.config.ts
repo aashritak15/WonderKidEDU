@@ -18,6 +18,12 @@ export default {
 			}
 		},
 		extend: {
+			fontFamily: {
+				sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+			},
+			letterSpacing: {
+				headline: '-0.02em',
+			},
 			colors: {
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
@@ -64,9 +70,17 @@ export default {
 				},
                 // Wonder Kid EDU specific colors
                 wonderkid: {
-                    blue: '#4393e3',
-                    purple: '#7e5db1',
-                }
+                    blue: '#5B8DB8',
+                    purple: '#7E6390',
+                },
+                // Pastel palette (solid colors only, no gradients)
+                cream: '#FFFBF5',
+                sky: { DEFAULT: '#A7C7E7', ink: '#5B8DB8' },
+                lavender: '#CDB4DB',
+                peach: '#FFD6BA',
+                mint: '#C1E1C1',
+                butter: '#FFF1B5',
+                ink: { DEFAULT: '#3F3D56', muted: '#6B7280' }
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
@@ -99,16 +113,6 @@ export default {
                     '50%': { transform: 'translateX(-25%)' },
                     '100%': { transform: 'translateX(-50%)' },
                 },
-                'gradient-x': {
-                    '0%, 100%': {
-                        'background-size': '200% 200%',
-                        'background-position': 'left center'
-                    },
-                    '50%': {
-                        'background-size': '200% 200%',
-                        'background-position': 'right center'
-                    }
-                },
                 'fadeIn': {
                     '0%': { opacity: '0' },
                     '100%': { opacity: '1' }
@@ -117,6 +121,14 @@ export default {
                     '0%': { width: '0' },
                     '50%': { width: '100%' },
                     '100%': { width: '100%' }
+                },
+                'rise-in': {
+                    '0%': { opacity: '0', transform: 'translateY(12px)' },
+                    '100%': { opacity: '1', transform: 'translateY(0)' },
+                },
+                'dot-bounce': {
+                    '0%, 80%, 100%': { transform: 'translateY(0)', opacity: '0.4' },
+                    '40%': { transform: 'translateY(-4px)', opacity: '1' },
                 },
                 'blink': {
                     '0%, 100%': { borderColor: 'transparent' },
@@ -128,15 +140,11 @@ export default {
 				'accordion-up': 'accordion-up 0.2s ease-out',
                 'float': 'float 6s ease-in-out infinite',
                 'wave': 'wave 15s linear infinite',
-                'gradient-x': 'gradient-x 5s ease infinite',
                 'fadeIn': 'fadeIn 1s ease-in forwards',
+                'rise-in': 'rise-in 0.5s ease-out both',
+                'dot-bounce': 'dot-bounce 1.2s ease-in-out infinite',
                 'typing': 'typing 3.5s steps(40, end), blink .75s step-end infinite'
 			},
-            backgroundImage: {
-                'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-                'wk-gradient': 'linear-gradient(90deg, #4393e3, #7e5db1)',
-                'wk-gradient-hover': 'linear-gradient(90deg, #3a87d6, #7252a7)',
-            }
 		}
 	},
 	plugins: [require("tailwindcss-animate")],

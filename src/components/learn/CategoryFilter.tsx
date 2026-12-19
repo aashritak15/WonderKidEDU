@@ -16,7 +16,7 @@ const CategoryFilter = ({ activeCategory, setActiveCategory }: CategoryFilterPro
           onClick={() => setActiveCategory(category)}
           className={`px-4 py-2 rounded-full text-sm transition-colors ${
             category === activeCategory 
-              ? "bg-wk-gradient text-white" 
+              ? "bg-sky text-ink" 
               : "bg-white text-gray-700 hover:bg-gray-100"
           }`}
         >

@@ -13,7 +13,7 @@ const Donate = () => {
     <>
       <Navbar />
       <main className="pt-24">
-        <section className="bg-gradient-to-b from-blue-50 to-purple-50 py-20">
+        <section className="bg-sky/20 py-20">
           <div className="wk-container">
             <div className="text-center max-w-3xl mx-auto">
               <h1 className="text-4xl md:text-5xl font-bold mb-6 text-gradient">Support Our Mission</h1>
@@ -38,7 +38,7 @@ const Donate = () => {
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="card p-8 text-center">
-                <div className="w-20 h-20 mx-auto mb-6 bg-blue-100 rounded-full flex items-center justify-center">
+                <div className="w-20 h-20 mx-auto mb-6 bg-sky/40 rounded-full flex items-center justify-center">
                   <BookOpen className="text-wonderkid-blue h-10 w-10" />
                 </div>
                 <h3 className="text-xl font-bold mb-4 text-wonderkid-blue">Educational Resources</h3>
@@ -48,7 +48,7 @@ const Donate = () => {
               </div>
               
               <div className="card p-8 text-center">
-                <div className="w-20 h-20 mx-auto mb-6 bg-purple-100 rounded-full flex items-center justify-center">
+                <div className="w-20 h-20 mx-auto mb-6 bg-lavender/50 rounded-full flex items-center justify-center">
                   <Users className="text-wonderkid-purple h-10 w-10" />
                 </div>
                 <h3 className="text-xl font-bold mb-4 text-wonderkid-purple">Community Programs</h3>
@@ -58,7 +58,7 @@ const Donate = () => {
               </div>
               
               <div className="card p-8 text-center">
-                <div className="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-blue-100 to-purple-100 rounded-full flex items-center justify-center">
+                <div className="w-20 h-20 mx-auto mb-6 bg-lavender/50 rounded-full flex items-center justify-center">
                   <Award className="text-wonderkid-blue h-10 w-10" />
                 </div>
                 <h3 className="text-xl font-bold mb-4 text-gradient">Research & Innovation</h3>
